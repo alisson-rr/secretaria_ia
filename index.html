@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Secretária IA - SaaS Operacional para Clínicas</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="dnf.png" alt="DNF Logo" class="logo-img">
+            </div>
+            <div class="nav-menu">
+                <a href="#home" class="nav-link">Projeto</a>
+                <a href="#overview" class="nav-link">Visão Geral</a>
+                <a href="#features" class="nav-link">Funcionalidades</a>
+                <a href="#tech" class="nav-link">Tecnologias</a>
+                <a href="#screens" class="nav-link">Fluxo</a>
+            </div>
+            <div class="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    💬 Secretária IA
+                </h1>
+                <p class="hero-description">
+                    SaaS operacional para clínicas, consultórios e profissionais da saúde que desejam automatizar atendimento, agendamento, follow-ups e operação de relacionamento com pacientes via WhatsApp, utilizando uma Secretária IA inteligente.
+                </p>
+            </div>
+            <div class="hero-image">
+                <div class="project-showcase">
+                    <div class="showcase-card">
+                        <div class="showcase-icon">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <h3>100% Self-Service</h3>
+                        <p>Onboarding guiado e ativação em minutos</p>
+                    </div>
+                    <div class="showcase-card">
+                        <div class="showcase-icon">
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                        <h3>WhatsApp-First</h3>
+                        <p>Atendimento automatizado via IA</p>
+                    </div>
+                    <div class="showcase-card">
+                        <div class="showcase-icon">
+                            <i class="fas fa-clinic-medical"></i>
+                        </div>
+                        <h3>Multi-Unidade</h3>
+                        <p>Gerencie várias unidades em uma conta</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-particles"></div>
+    </section>
+
+    <!-- Overview Section -->
+    <section id="overview" class="overview">
+        <div class="container">
+            <div class="section-header">
+                <h2>Visão Geral do Projeto</h2>
+                <p>Secretária IA - Painel Operacional para Clínicas</p>
+            </div>
+            <div class="overview-content">
+                <div class="overview-text">
+                    <h3>A plataforma funciona como um painel operacional central para clínicas</h3>
+                    <p>Clínicas podem configurar e operar sua Secretária IA de forma totalmente self-service. O sistema permite gerenciar conversas, agenda, pacientes, serviços, cobrança e métricas em um único lugar, enquanto a automação da IA roda em um motor externo no n8n.</p>
+                    
+                    <p>O produto é construído com arquitetura multi-tenant e suporte a múltiplas unidades, permitindo que uma clínica opere diversas unidades dentro da mesma conta.</p>
+                    
+                    <p><strong>O objetivo é permitir que clínicas configurem tudo sozinhas e tenham uma operação automatizada funcionando em poucos minutos.</strong></p>
+                </div>
+                <div class="overview-stats">
+                    <div class="stat-card">
+                        <h4>Objetivos da v1</h4>
+                        <ul>
+                            <li>Permitir que clínicas ativem a Secretária IA sem depender de setup manual</li>
+                            <li>Centralizar atendimento, agenda, CRM e operação em um único painel</li>
+                            <li>Automatizar atendimento e agendamento via WhatsApp</li>
+                            <li>Criar experiência de onboarding guiado com ativação rápida</li>
+                            <li>Validar o modelo SaaS com cobrança recorrente via Stripe</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Personas Section -->
+    <section class="personas-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Personas Prioritárias</h2>
+                <p>Clínicas e consultórios que dependem de atendimento via WhatsApp</p>
+            </div>
+            <div class="personas-grid">
+                <div class="persona-card">
+                    <h4>Donos de Clínicas Pequenas/Médias</h4>
+                    <p>Equipe pequena, atendimento manual no WhatsApp, perda de leads e demora na resposta.</p>
+                </div>
+                <div class="persona-card">
+                    <h4>Profissionais da Saúde Autônomos</h4>
+                    <p>Médicos, dentistas, psicólogos, fisioterapeutas e clínicas estéticas.</p>
+                </div>
+                <div class="persona-card">
+                    <h4>Clínicas com Múltiplas Unidades</h4>
+                    <p>Precisam organizar atendimento e agenda por unidade, centralizar operação e métricas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-header">
+                <h2>Funcionalidades Essenciais (MVP)</h2>
+                <p>Todas as funcionalidades planejadas para a primeira versão</p>
+            </div>
+            <div class="features-categories">
+                <div class="feature-category">
+                    <h3><i class="fas fa-user-plus"></i> Criação de Conta e Assinatura</h3>
+                    <ul>
+                        <li>Cadastro de conta e login com escolha de plano</li>
+                        <li>Pagamento da assinatura e ativação automática</li>
+                        <li>Bloqueio automático em caso de inadimplência</li>
+                        <li>Integração com Stripe para cobrança recorrente</li>
+                    </ul>
+                </div>
+                
+                <div class="feature-category">
+                    <h3><i class="fas fa-magic"></i> Onboarding Guiado da Clínica</h3>
+                    <ul>
+                        <li>Wizard de configuração com vídeo curto + formulário + barra de progresso</li>
+                        <li>Etapas: especialidade, dados da clínica, unidades, profissionais, serviços</li>
+                        <li>Conexão do WhatsApp e Google Calendar</li>
+                        <li>Configuração das regras da IA e ativação da operação</li>
+                    </ul>
+                </div>
+                
+                <div class="feature-category">
+                    <h3><i class="fas fa-comments"></i> Central de Conversas</h3>
+                    <ul>
+                        <li>Sistema de atendimento inspirado no Chatwoot</li>
+                        <li>Chat em tempo real com histórico completo</li>
+                        <li>Envio/visualização de anexos e reprodução de áudios</li>
+                        <li>Takeover humano (assumir conversa da IA) e notas internas</li>
+                    </ul>
+                </div>
+                
+                <div class="feature-category">
+                    <h3><i class="fas fa-users"></i> CRM de Pacientes</h3>
+                    <ul>
+                        <li>Sistema visual de gestão em formato Kanban</li>
+                        <li>Histórico de conversas, status no funil, profissional responsável</li>
+                        <li>A IA atualiza automaticamente status e estágio do paciente</li>
+                    </ul>
+                </div>
+                
+                <div class="feature-category">
+                    <h3><i class="fas fa-calendar-alt"></i> Agenda de Consultas</h3>
+                    <ul>
+                        <li>Integração com Google Calendar</li>
+                        <li>Agenda geral e por profissional com verificação de conflitos</li>
+                        <li>Criação, reagendamento, cancelamento e bloqueio de horários</li>
+                        <li>Confirmação automática de consultas pela IA</li>
+                    </ul>
+                </div>
+                
+                <div class="feature-category">
+                    <h3><i class="fas fa-tachometer-alt"></i> Dashboard Operacional</h3>
+                    <ul>
+                        <li>Métricas: novos contatos, leads, agendamentos, consultas realizadas</li>
+                        <li>Tempo médio de resposta, follow-ups ativos, funil de conversão</li>
+                        <li>Análise temporal, no-shows, faturamento potencial</li>
+                        <li>Origem de leads e integração com campanhas de anúncios</li>
+                    </ul>
+                </div>
+                
+                <div class="feature-category">
+                    <h3><i class="fas fa-robot"></i> Configuração da Secretária IA</h3>
+                    <ul>
+                        <li>Fluxos de atendimento, follow-ups e lembretes automáticos</li>
+                        <li>Regras de escalonamento para humano</li>
+                        <li>Política de preços e tom de voz da assistente</li>
+                        <li>Interface visual para o motor de automação n8n</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tech Stack Section -->
+    <section id="tech" class="tech">
+        <div class="container">
+            <div class="section-header">
+                <h2>Requisitos Não-Funcionais</h2>
+                <p>Stack tecnológica e especificações do projeto</p>
+            </div>
+            <div class="tech-grid">
+                <div class="tech-card">
+                    <div class="tech-icon">
+                        <i class="fas fa-desktop"></i>
+                    </div>
+                    <h3>Plataforma</h3>
+                    <p><strong>Web SaaS responsivo</strong> para mobile</p>
+                </div>
+                <div class="tech-card">
+                    <div class="tech-icon">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <h3>Automação</h3>
+                    <p><strong>n8n</strong> - Motor de automação IA</p>
+                </div>
+                <div class="tech-card">
+                    <div class="tech-icon">
+                        <i class="fab fa-whatsapp"></i>
+                    </div>
+                    <h3>Comunicação</h3>
+                    <p><strong>WhatsApp</strong> integrado</p>
+                </div>
+                <div class="tech-card">
+                    <div class="tech-icon">
+                        <i class="fas fa-calendar"></i>
+                    </div>
+                    <h3>Agenda</h3>
+                    <p><strong>Google Calendar</strong></p>
+                </div>
+                <div class="tech-card">
+                    <div class="tech-icon">
+                        <i class="fas fa-credit-card"></i>
+                    </div>
+                    <h3>Pagamentos</h3>
+                    <p><strong>Stripe</strong> para SaaS e clínicas</p>
+                </div>
+                <div class="tech-card">
+                    <div class="tech-icon">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <h3>Arquitetura</h3>
+                    <p><strong>Multi-tenant</strong> com múltiplas unidades</p>
+                </div>
+                <div class="tech-card">
+                    <div class="tech-icon">
+                        <i class="fas fa-clinic-medical"></i>
+                    </div>
+                    <h3>Capacidade</h3>
+                    <p>Suporte inicial para <strong>centenas de clínicas</strong></p>
+                </div>
+                <div class="tech-card">
+                    <div class="tech-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Isolamento</h3>
+                    <p><strong>Dados isolados</strong> entre contas</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Screens Section -->
+    <section id="screens" class="screens">
+        <div class="container">
+            <div class="section-header">
+                <h2>Fluxo Principal do Usuário</h2>
+                <p>Processo de ativação da clínica</p>
+            </div>
+            <div class="screens-grid">
+                <div class="screen-category">
+                    <h3>1. Criação de Conta</h3>
+                    <ul>
+                        <li><strong>Acessa o site</strong>, cria conta e escolhe plano</li>
+                    </ul>
+                </div>
+                
+                <div class="screen-category">
+                    <h3>2. Pagamento</h3>
+                    <ul>
+                        <li><strong>Realiza pagamento</strong> da assinatura via Stripe</li>
+                    </ul>
+                </div>
+                
+                <div class="screen-category">
+                    <h3>3. Onboarding</h3>
+                    <ul>
+                        <li><strong>Escolhe especialidade</strong> e configura dados da clínica</li>
+                    </ul>
+                </div>
+                
+                <div class="screen-category">
+                    <h3>4. Configuração</h3>
+                    <ul>
+                        <li><strong>Cadastra unidades</strong>, profissionais e serviços</li>
+                    </ul>
+                </div>
+                
+                <div class="screen-category">
+                    <h3>5. Integrações</h3>
+                    <ul>
+                        <li><strong>Conecta WhatsApp</strong> e Google Calendar</li>
+                    </ul>
+                </div>
+                
+                <div class="screen-category">
+                    <h3>6. Regras da IA</h3>
+                    <ul>
+                        <li><strong>Configura comportamento</strong> e tom de voz da Secretária IA</li>
+                    </ul>
+                </div>
+                
+                <div class="screen-category">
+                    <h3>7. Ativação</h3>
+                    <ul>
+                        <li><strong>Revisa configurações</strong> e ativa a operação</li>
+                    </ul>
+                </div>
+                
+                <div class="screen-category">
+                    <h3>8. Operação Ativa</h3>
+                    <ul>
+                        <li><strong>Secretária IA começa</strong> a atender, leads entram no CRM e agendamentos são criados</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="success-metrics">
+                <h3>Indicadores de Sucesso da v1</h3>
+                <div class="metrics-grid">
+                    <div class="metric-card">
+                        <h4>30+ clínicas ativas</h4>
+                        <p>utilizando a plataforma</p>
+                    </div>
+                    <div class="metric-card">
+                        <h4>1.000+ conversas</h4>
+                        <p>mensais processadas pela IA</p>
+                    </div>
+                    <div class="metric-card">
+                        <h4>200+ agendamentos</h4>
+                        <p>realizados através da IA</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Insights Section -->
+    <section class="insights">
+        <div class="container">
+            <div class="section-header">
+                <h2>Insights & Oportunidades</h2>
+                <p>Análise do mercado de automação para clínicas e posicionamento estratégico</p>
+            </div>
+            
+            <div class="insights-grid">
+                <div class="insight-category">
+                    <div class="insight-header">
+                        <div class="insight-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <h3>1. Padrões do Mercado</h3>
+                    </div>
+                    <div class="insight-content">
+                        <div class="insight-item">
+                            <h4>Agenda + Comunicação Automatizada</h4>
+                            <p>Quase todas as plataformas combinam agendamento, lembretes automáticos e CRM de pacientes.</p>
+                        </div>
+                        <div class="insight-item">
+                            <h4>Poucas integram fluxo completo</h4>
+                            <p>Poucas conectam conversas + CRM + agenda + automação em um fluxo único centrado no WhatsApp.</p>
+                        </div>
+                        <div class="insight-item">
+                            <h4>Validação do conceito</h4>
+                            <p>Isso valida diretamente o conceito da Secretária IA operacional.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="insight-category">
+                    <div class="insight-header">
+                        <div class="insight-icon">
+                            <i class="fas fa-rocket"></i>
+                        </div>
+                        <h3>2. Gap Relevante: WhatsApp</h3>
+                    </div>
+                    <div class="insight-content">
+                        <div class="insight-item">
+                            <h4>WhatsApp como opcional</h4>
+                            <p>A maioria das plataformas usa email ou SMS, tratando WhatsApp apenas como integração opcional.</p>
+                        </div>
+                        <div class="insight-item">
+                            <h4>Poucas são WhatsApp-first</h4>
+                            <p>Poucas plataformas são nativamente focadas em WhatsApp como canal principal.</p>
+                        </div>
+                        <div class="insight-item">
+                            <h4>Posicionamento único</h4>
+                            <p>Secretária IA pode se posicionar como "Operating System de atendimento via WhatsApp para clínicas".</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="insight-category full-width">
+                    <div class="insight-header">
+                        <div class="insight-icon">
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <h3>3. Diferenciais Competitivos</h3>
+                    </div>
+                    <div class="differentials-grid">
+                        <div class="differential-card">
+                            <div class="differential-icon">
+                                <i class="fas fa-magic"></i>
+                            </div>
+                            <h4>Onboarding Guiado</h4>
+                            <p>Ativação em minutos com setup self-service, automação plugada no n8n - diferencial de produto real.</p>
+                        </div>
+                        <div class="differential-card">
+                            <div class="differential-icon">
+                                <i class="fab fa-whatsapp"></i>
+                            </div>
+                            <h4>WhatsApp-First</h4>
+                            <p>Canal primário de atendimento via WhatsApp com IA, ao invés de email/SMS como concorrentes.</p>
+                        </div>
+                        <div class="differential-card">
+                            <div class="differential-icon">
+                                <i class="fas fa-layer-group"></i>
+                            </div>
+                            <h4>UX Operacional</h4>
+                            <p>Softwares concorrentes são complexos e exigem setup manual. Secretária IA foca em simplicidade.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Design Section -->
+    <section class="design">
+        <div class="container">
+            <div class="design-grid">
+                <div class="design-category">
+                    <div class="section-header">
+                        <h2>Logotipo Conceitual</h2>
+                        <p>Identidade visual da Secretária IA</p>
+                    </div>
+                    <div class="logo-details">
+                        <div class="logo-item">
+                            <h4>Nome: 💬 Secretária IA</h4>
+                        </div>
+                        <div class="logo-item">
+                            <h4>Tipografia</h4>
+                            <p>Moderna e sem serifa, com aparência limpa e tecnológica (estilo dashboard SaaS).</p>
+                        </div>
+                        <div class="logo-item">
+                            <h4>Ícone complementar</h4>
+                            <p>Balão de conversa com um pequeno símbolo de agenda/check dentro.</p>
+                        </div>
+                        <div class="logo-item">
+                            <h4>Estilo geral</h4>
+                            <p>Profissional, tecnológico e confiável. Ideal para dashboards SaaS e produtos de automação com IA.</p>
+                        </div>
+                        <div class="logo-preview">
+                            <div class="logo-example">
+                                <span style="font-size: 3rem;">💬</span>
+                                <span style="font-size: 1.5rem; font-weight: 600; color: #2F6BFF;">Secretária IA</span>
+                            </div>
+                            <p class="logo-description">Logotipo conceitual da Secretária IA</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="design-category">
+                    <div class="section-header">
+                        <h2>Paleta de Cores do App</h2>
+                        <p>Sistema cromático estratégico</p>
+                    </div>
+                    <div class="color-palette">
+                        <div class="color-item">
+                            <div class="color-swatch" style="background-color: #2F6BFF;"></div>
+                            <div class="color-info">
+                                <h4>Azul Confiança</h4>
+                                <p class="color-code">#2F6BFF</p>
+                                <p class="color-usage">Botões principais, links, elementos interativos, destaque do produto</p>
+                            </div>
+                        </div>
+                        <div class="color-item">
+                            <div class="color-swatch" style="background-color: #22C55E;"></div>
+                            <div class="color-info">
+                                <h4>Verde Ativação</h4>
+                                <p class="color-code">#22C55E</p>
+                                <p class="color-usage">Confirmações, sucesso, consultas confirmadas, estados positivos</p>
+                            </div>
+                        </div>
+                        <div class="color-item">
+                            <div class="color-swatch" style="background-color: #F4F6F8; border: 2px solid #e2e8f0;"></div>
+                            <div class="color-info">
+                                <h4>Cinza Nuvem</h4>
+                                <p class="color-code">#F4F6F8</p>
+                                <p class="color-usage">Fundo das telas, áreas de dashboard, containers leves</p>
+                            </div>
+                        </div>
+                        <div class="color-item">
+                            <div class="color-swatch" style="background-color: #1E293B;"></div>
+                            <div class="color-info">
+                                <h4>Azul Profundo</h4>
+                                <p class="color-code">#1E293B</p>
+                                <p class="color-usage">Menus laterais, header do painel, barras de navegação</p>
+                            </div>
+                        </div>
+                        <div class="color-item">
+                            <div class="color-swatch" style="background-color: #111827;"></div>
+                            <div class="color-info">
+                                <h4>Grafite Texto</h4>
+                                <p class="color-code">#111827</p>
+                                <p class="color-usage">Títulos, textos principais e conteúdo do sistema</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Investment Section -->
+    <section class="investment">
+        <div class="container">
+            <div class="section-header">
+                <h2>O Investimento</h2>
+                <p>Plataforma completa para sua clínica</p>
+            </div>
+            
+            <div class="investment-plans" style="display: flex; justify-content: center;">
+                <div class="plan-card featured" style="max-width: 600px;">   
+                    <div class="plan-header">
+                        <h3>Versão Completa</h3>
+                        <div class="plan-price">
+                            <span class="price-value">6x de R$4.416</span>
+                            <p style="font-size: 0.9rem; color: #64748b; margin-top: 0.5rem;">Total: R$26.496</p>
+                        </div>
+                    </div>
+                    <div class="plan-features">
+                        <div class="feature-item">
+                            <h4>Conta e Assinatura</h4>
+                            <p>Cadastro, login, escolha de plano e integração Stripe</p>
+                        </div>
+                        <div class="feature-item">
+                            <h4>Onboarding Guiado Completo</h4>
+                            <p>Wizard com vídeos, barra de progresso e ativação automática</p>
+                        </div>
+                        <div class="feature-item">
+                            <h4>Central de Conversas</h4>
+                            <p>Chat em tempo real com histórico e takeover humano</p>
+                        </div>
+                        <div class="feature-item">
+                            <h4>CRM de Pacientes</h4>
+                            <p>Pipeline visual em Kanban com status automático</p>
+                        </div>
+                        <div class="feature-item">
+                            <h4>Agenda Integrada</h4>
+                            <p>Integração com Google Calendar e verificação de conflitos</p>
+                        </div>
+                        <div class="feature-item">
+                            <h4>Sistema Multi-Unidade</h4>
+                            <p>Gestão completa de múltiplas unidades com dados isolados</p>
+                        </div>
+                        <div class="feature-item">
+                            <h4>Configuração Avançada da IA</h4>
+                            <p>Fluxos, follow-ups, lembretes, escalonamento e tom de voz</p>
+                        </div>
+                        <div class="feature-item">
+                            <h4>Financeiro da Clínica</h4>
+                            <p>Cobranças via PIX, verificação automática e relatórios</p>
+                        </div>
+                        <div class="feature-item">
+                            <h4>Dashboard Completo</h4>
+                            <p>Métricas avançadas, funil, origem de leads e integração com anúncios</p>
+                        </div>
+                        <div class="feature-item">
+                            <h4>Integração n8n</h4>
+                            <p>Motor de automação completo via APIs e Webhooks</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bonus-section">
+                <div class="bonus-header">
+                    <h3>🎁 Bônus fechando até <span id="countdown-timer"></span></h3>
+                    <p style="margin-top: 1rem; color: #ffffff;">Se fecharmos hoje, consigo incluir alguns bônus para ajudar na fase inicial:</p>
+                    <p style="font-size: 2rem; font-weight: 700; color: #ffffff; margin-top: 1rem;">5x de R$4.000</p>
+                    <p style="font-size: 0.9rem; color: rgba(255,255,255,0.8); margin-top: 0.25rem;">Total: R$20.000</p>
+                </div>
+                <div class="bonus-grid">
+                    <div class="bonus-item">
+                        <div class="bonus-icon">
+                            <i class="fas fa-cogs"></i>
+                        </div>
+                        <h4>3 meses de n8n pagos</h4>
+                        <p>Motor de automação rodando sem custo nos primeiros 3 meses.</p>
+                    </div>
+                    <div class="bonus-item">
+                        <div class="bonus-icon">
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                        <h4>3 meses de Evolution API</h4>
+                        <p>Integração WhatsApp funcionando sem custo adicional.</p>
+                    </div>
+                    <div class="bonus-item">
+                        <div class="bonus-icon">
+                            <i class="fas fa-headset"></i>
+                        </div>
+                        <h4>3 meses de suporte pós lançamento</h4>
+                        <p>20h/mês de acompanhamento técnico após o lançamento.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="support-section" style="margin-top: 3rem; padding: 2rem; background: #f8fafc; border-radius: 1rem;">
+                <h3 style="text-align: center; margin-bottom: 1.5rem; color: #1E293B;">Suporte e Evoluções</h3>
+                <div style="display: flex; justify-content: center; gap: 2rem; flex-wrap: wrap;">
+                    <div style="text-align: center; padding: 1.5rem; background: white; border-radius: 0.75rem; min-width: 200px;">
+                        <h4 style="color: #2F6BFF; margin-bottom: 0.5rem;">Hora técnica avulsa</h4>
+                        <p style="font-size: 1.5rem; font-weight: 700; color: #111827;">R$249/h</p>
+                    </div>
+                    <div style="text-align: center; padding: 1.5rem; background: white; border-radius: 0.75rem; min-width: 200px;">
+                        <h4 style="color: #2F6BFF; margin-bottom: 0.5rem;">Plano de acompanhamento</h4>
+                        <p style="font-size: 1.5rem; font-weight: 700; color: #111827;">R$1.992</p>
+                        <p style="font-size: 0.875rem; color: #64748b;">20h/mês</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="dnf.png" alt="DNF Logo" class="logo-img">
+                </div>
+                <div class="footer-links">
+                    <a href="#overview">Visão Geral</a>
+                    <a href="#features">Funcionalidades</a>
+                    <a href="#tech">Tecnologias</a>
+                    <a href="#screens">Fluxo</a>
+                </div>
+                <div class="footer-social">
+                    <a href="https://instagram.com/devnoflow" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="https://wa.me/5551994408307" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Portfólio de Desenvolvimento. Projeto Secretária IA disponível para implementação.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Countdown Timer - hoje à meia-noite
+        function updateCountdown() {
+            const now = new Date();
+            const midnight = new Date();
+            midnight.setHours(23, 59, 59, 999);
+            
+            const timeLeft = midnight - now;
+            
+            if (timeLeft > 0) {
+                const hours = Math.floor(timeLeft / (1000 * 60 * 60));
+                const minutes = Math.floor((timeLeft % (1000 * 60 * 60)) / (1000 * 60));
+                const seconds = Math.floor((timeLeft % (1000 * 60)) / 1000);
+                
+                document.getElementById('countdown-timer').innerHTML = 
+                    `${hours.toString().padStart(2, '0')}:${minutes.toString().padStart(2, '0')}:${seconds.toString().padStart(2, '0')}`;
+            } else {
+                document.getElementById('countdown-timer').innerHTML = "EXPIRADO";
+            }
+        }
+        
+        // Update countdown every second
+        setInterval(updateCountdown, 1000);
+        updateCountdown(); // Initial call
+    </script>
+</body>
+</html>
